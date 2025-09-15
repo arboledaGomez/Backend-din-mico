@@ -1,0 +1,19 @@
+# DEPENDENCIAS 
+node_modules/
+package-lock.json
+
+# logs 
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# archivos temporales de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de entorno  (variables secretas)
+.env
+.env.local      
+.env.*.local
+.vscode/
